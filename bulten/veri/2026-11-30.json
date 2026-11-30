@@ -1,0 +1,562 @@
+{
+ "tarih": "2026-11-30",
+ "genel": "Geçen hafta (23–27 Kasım) ABD borsaları önceki haftanın sert düşüşünün ardından güçlü toparlandı: S&P 500 %5,6 yükselişle 7.297,49'dan, Nasdaq %6,7 yükselişle 24.129,50'den, Dow Jones %5,5 yükselişle 50.774,94'ten kapandı; Dow için 2022'den bu yana en iyi hafta oldu ve 11 sektörün tamamı haftayı artıda bitirdi. Yükselişe yapay zekâ ve çip hisselerindeki toparlanma öncülük etti; Cuma günü Micron %7'nin üzerinde yükseldi. 10 yıllık tahvil faizi %4,86'dan %4,94'e çıktı, altın Cuma günü %2,8 artışla ons başına ~3.635 $'a toparlandı, WTI petrol ~82,80 $'dan kapandı. Piyasa 8–9 Aralık Fed toplantısında faiz artırımı bekliyor. Bu hafta: 1 Aralık ISM imalat ve JOLTS, 3 Aralık ISM hizmet, 4 Aralık Kasım tarım dışı istihdam raporu. Listeden bu hafta (30 Kasım–4 Aralık) bilanço açıklayacak şirket yok; sıradakiler LULU 8 Aralık (teyitli), ADBE 9 Aralık ve MU Aralık ortası (15 veya 17 Aralık, teyitsiz).",
+ "sirketler": [
+  {
+   "ticker": "ADBE",
+   "sirket": "Adobe",
+   "sira": 1,
+   "puan": "84%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "olumlu",
+   "ozet": "Hisse 24 Kasım'da yatırımcıların yapay zekâ hisselerinden geleneksel kurumsal yazılıma kaymasıyla %4,19 yükselip 233,36 $'a çıktı; 27 Kasım'da 234,79 $ civarında işlem gördü (son 5 seansta yaklaşık +%5,9). Adobe'nin verilerine göre ABD'de Şükran Günü çevrim içi harcaması yıllık %10,4 artışla 7,1 milyar $ oldu ve şirketin 6,9 milyar $'lık tahminini aştı. 9 Aralık'taki 4. çeyrek bilançosunda beklenti hisse başı kâr 6,33 $, gelir 6,83 milyar $.",
+   "kaynaklar": [
+    {
+     "baslik": "Benzinga – Adobe hissesi salı günü neden yükseldi?",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63596464/why-is-adobe-stock-trading-higher-on-tuesday"
+    },
+    {
+     "baslik": "JournalArta – Şükran Günü harcama verisiyle Adobe 234,79 $'a çıktı",
+     "url": "https://journalarta.com/en/2026/11/28/adobe-shares-edge-higher-as-thanksgiving-online-spending-tops-forecasts/"
+    }
+   ]
+  },
+  {
+   "ticker": "NEM",
+   "sirket": "Newmont",
+   "sira": 2,
+   "puan": "84%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "notr",
+   "ozet": "Hisse 25 Kasım'da altının ons başına 3.500 $'ın altına inmesi (Ağustos 2025'ten beri en düşük seviye) ve güçlü dolarla %5,12 düşerek 94,59 $'a geriledi; aynı gün hisse başı 0,26 $ temettü için hak kullanım tarihiydi. 27 Kasım'da ise altındaki toparlanma, zayıflayan dolar ve gerileyen tahvil faizleriyle hisse %5,38 yükseldi. Sıradaki bilanço Şubat 2027'de (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "WiseVoter – Altın 3.500 $ altına inerken Newmont %5 düştü",
+     "url": "https://wisevoter.com/world/us/2026/11/25/newmont-stock-falls-gold-below-3500"
+    },
+    {
+     "baslik": "TradingKey – Newmont 27 Kasım'da %5,38 yükseldi",
+     "url": "https://www.tradingkey.com/news/market-movers/262325850-market-movers-nem-20261127"
+    }
+   ]
+  },
+  {
+   "ticker": "DECK",
+   "sirket": "Deckers Outdoor",
+   "sira": 3,
+   "puan": "83%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "olumlu",
+   "ozet": "Şirkete özel büyük bir duyuru olmadan hisse 27 Kasım'da biten haftada %11,55 yükselip 86,94 $'dan kapandı (S&P 500'ün yaklaşık 6 puan üzerinde); haber akışı UGG'nin tatil sezonu 'Holiday Parlor' pop-up mağazasına odaklandı. 29 analistin ortalama hedef fiyatı yaklaşık 96,98 $ (aralık 70–137 $). Sıradaki bilanço 28 Ocak 2027, kapanış sonrası.",
+   "kaynaklar": [
+    {
+     "baslik": "Longbridge – Haftalık özet: DECK haftada %11,55 yükseldi",
+     "url": "https://longbridge.com/en/news/307084251"
+    }
+   ]
+  },
+  {
+   "ticker": "MU",
+   "sirket": "Micron Technology",
+   "sira": 4,
+   "puan": "82%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "olumsuz",
+   "ozet": "BNP Paribas Exane hisseyi 'Outperform'dan 'Nötr/Tut'a indirip hedef fiyatı 1.700 $'dan 775 $'a çekti; hisse 24 Kasım'da yaklaşık %11 düşerek 629,79 $'a indi. 25 Kasım'da UBS 'Al' tavsiyesini korurken hedefi 1.625 $'dan 1.100 $'a düşürdü, TrendForce da Çinli bulut sağlayıcıların 2027 bellek siparişlerini azalttığını açıkladı; hisse gün içinde 548,13 $'ı gördükten sonra %4,53 düşüşle 601,25 $'dan kapandı. Sıradaki bilanço 17 Aralık civarı (şirket teyidi yok; önceki kaynaklar 15 Aralık diyordu).",
+   "kaynaklar": [
+    {
+     "baslik": "FinanceFeeds – UBS hedefi 1.100 $'a indirdi, BNP not indirdi",
+     "url": "https://financefeeds.com/micron-mu-stock-601-thanksgiving-after-ubs-target-cut-to-1100-bull-672-bear-548/"
+    },
+    {
+     "baslik": "Gotrade – TrendForce bellek görünümüyle Micron %4,5 düştü",
+     "url": "https://www.heygotrade.com/en/news/micron-mu-stock-news-november-26-2026/"
+    }
+   ]
+  },
+  {
+   "ticker": "CRUS",
+   "sirket": "Cirrus Logic",
+   "sira": 5,
+   "puan": "80%",
+   "endeks": "Aday",
+   "yeni": false,
+   "yon": "yok",
+   "ozet": "Bu hafta kayda değer bir şirket haberi yok; yalnızca Zacks Research'ün 30 Kasım'da 3. çeyrek hisse başı kâr tahminini düşürdüğü bildirildi. En son önemli olay 4 Kasım'daki 2. çeyrek bilançosuydu. Sıradaki bilanço Şubat 2027 başında (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "MarketBeat – Zacks, Cirrus Logic 3. çeyrek tahminini düşürdü",
+     "url": "https://www.marketbeat.com/instant-alerts/estimates-q3-eps-estimates-for-cirrus-logic-reduced-by-zacks-research-2026-11-30/"
+    }
+   ]
+  },
+  {
+   "ticker": "TPR",
+   "sirket": "Tapestry",
+   "sira": 6,
+   "puan": "80%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "yok",
+   "ozet": "Bu hafta kayda değer bir şirket haberi yok; en son önemli olay 5 Kasım'daki mali 2027 1. çeyrek bilançosuydu (gelir %11 artışla 1,894 milyar $, yıllık beklenti yükseltildi). Sıradaki bilanço Şubat 2027 başında (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "Finviz – Tapestry mali 2027 1. çeyrek sonuçları",
+     "url": "https://finviz.com/news/416639/tapestry-inc-reports-fiscal-2027-first-quarter-results-and-raises-full-year-outlook"
+    }
+   ]
+  },
+  {
+   "ticker": "INTU",
+   "sirket": "Intuit",
+   "sira": 7,
+   "puan": "80%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "olumsuz",
+   "ozet": "HSBC 24 Kasım'da tavsiyeyi 'Al'dan 'Tut'a indirdi ve 292 $ hedef fiyat verdi; aynı gün tarihli haberlere göre Citi hedefini 343 $'a, Mizuho 380 $'a çekti. Hisse 25 Kasım'da %2,76 düşüşle 271,72 $'dan kapandı; son beş seansta kayıp %13,26, Aralık 2025 zirvesine (676,55 $) göre düşüş yaklaşık %60. Finans direktörü Sandeep Aujla 1 Aralık'ta UBS teknoloji konferansında konuşacak; sıradaki bilanço Şubat 2027 sonunda (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "ad-hoc-news – HSBC Intuit'i 'Tut'a indirdi",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/intuit-stock-hsbc-cuts-rating-to-hold-on-november-24/70564461"
+    },
+    {
+     "baslik": "Journalarta – Intuit hissesi 271,72 $'a geriledi",
+     "url": "https://journalarta.com/en/2026/11/27/intuit-stock-drops-to-271-72-as-bear-market-slump-deepens"
+    }
+   ]
+  },
+  {
+   "ticker": "EXEL",
+   "sirket": "Exelixis",
+   "sira": 8,
+   "puan": "79%",
+   "endeks": "Aday",
+   "yeni": false,
+   "yon": "yok",
+   "ozet": "Bu hafta kayda değer bir haber yok; şirket 24 Kasım'da yalnızca 1 Aralık'taki Citi 2026 Küresel Sağlık Konferansı'na katılacağını duyurdu. Sıradaki bilanço Şubat 2027'de (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "StockTitan – Exelixis Citi konferansına katılıyor",
+     "url": "https://www.stocktitan.net/news/EXEL/exelixis-to-participate-in-the-citi-2026-global-healthcare-n90v4hnw0wo3.html"
+    }
+   ]
+  },
+  {
+   "ticker": "CPT",
+   "sirket": "Camden Property Trust",
+   "sira": 9,
+   "puan": "78%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "olumsuz",
+   "ozet": "Hisse 23 Kasım'da ve 25 Kasım'da yeniden son 12 ayın en düşük seviyesine geriledi; şirket tarafında yeni bir açıklama yapılmadı. Düşüş, Kasım başındaki zayıf rehberlik ve art arda gelen hedef fiyat indirimlerinin ardından sürüyor. Sıradaki bilanço Şubat 2027 başında (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "MarketBeat – Camden 12 ayın dibinde",
+     "url": "https://www.marketbeat.com/instant-alerts/price-camden-property-trust-nyse-cpt-hits-new-12-month-low-time-to-sell-2026-11-23/"
+    }
+   ]
+  },
+  {
+   "ticker": "DINO",
+   "sirket": "HF Sinclair",
+   "sira": 10,
+   "puan": "78%",
+   "endeks": "Aday",
+   "yeni": false,
+   "yon": "olumsuz",
+   "ozet": "Hisse 23 Kasım'da 87,04 $'dan kapanarak üst üste 6. seansını da düşüşle geçirdi; bu serideki kayıp %14,8 oldu ve yaklaşık 2,7 milyar $ piyasa değeri silindi (aynı dönemde S&P 500 -%4,2). Son bir aydaki düşüş %28,1, 52 haftalık zirveye (127,57 $) uzaklık %31,8; Trefis düşüşü şirkete özel bir habere bağlamıyor. Sıradaki bilanço Şubat 2027'de (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "Trefis – HF Sinclair 6 günde %15 düştü",
+     "url": "https://www.trefis.com/stock/dino/articles/628251/hf-sinclair-stock-slides-15-over-6-straight-down-days/2026-11-24"
+    }
+   ]
+  },
+  {
+   "ticker": "MPC",
+   "sirket": "Marathon Petroleum",
+   "sira": 11,
+   "puan": "78%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "notr",
+   "ozet": "Hisse 25 Kasım'da 346,27 $'dan kapanarak 8 günlük düşüş serisini %16,3'e taşıdı; seri yaklaşık 18,8 milyar $ piyasa değerini sildi ve şirkete özel bir neden açıklanmadı. 27 Kasım'da hisse yaklaşık %4,3 toparlanıp 361 $ civarına çıktı; bazı kaynaklar bunu endeks fonlarının dengeleme alımlarına bağladı. Sıradaki bilanço Şubat 2027 başında (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "Trefis – MPC 8 günlük düşüş serisinde %16 kaybetti",
+     "url": "https://www.trefis.com/stock/mpc/articles/629287/marathon-petroleum-stock-extends-an-8-day-losing-streak-to-a-16-loss/2026-11-26"
+    },
+    {
+     "baslik": "MarketBeat – MPC hisseleri %4,3 yükseldi",
+     "url": "https://www.marketbeat.com/instant-alerts/price-marathon-petroleum-nyse-mpc-shares-climb-43-time-to-buy-2026-11-27/"
+    }
+   ]
+  },
+  {
+   "ticker": "LULU",
+   "sirket": "lululemon athletica",
+   "sira": 12,
+   "puan": "78%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "notr",
+   "ozet": "Şirket 24 Kasım'da 3. çeyrek bilançosunu 8 Aralık Salı günü açıklayacağını ve aynı gün 16:30'da (ABD Doğu saati) telefon konferansı yapacağını duyurdu. Kurucu Chip Wilson'ın Calgary'deki bir konferansta kadınlar ve Taylandlı gelinler hakkındaki sözleri tepki çekti; Taylandlı bazı fenomenler markayı boykot çağrısı yaptı. Hisse 27 Kasım'da yaklaşık 108 $ ile üst üste dördüncü günlük yükselişe yöneldi.",
+   "kaynaklar": [
+    {
+     "baslik": "Business Wire – lululemon 3. çeyrek bilanço tarihini açıkladı",
+     "url": "https://www.businesswire.com/news/home/20261124937928/en/lululemon-athletica-inc.-announces-third-quarter-fiscal-2026-earnings-conference-call"
+    },
+    {
+     "baslik": "Inside Retail Asia – Kurucunun sözleri tüketicileri kızdırdı",
+     "url": "https://insideretail.asia/2026/11/30/lululemon-founder-angers-consumers-with-remarks-about-thai-women/"
+    }
+   ]
+  },
+  {
+   "ticker": "SFM",
+   "sirket": "Sprouts Farmers Market",
+   "sira": 13,
+   "puan": "78%",
+   "endeks": "Aday",
+   "yeni": false,
+   "yon": "yok",
+   "ozet": "Bu hafta kayda değer bir şirket haberi yok; en son önemli gelişme 16 Kasım'da Stifel'in hisseyi 'Tut' notuyla takibe almasıydı. Hisse son işlem gününde 51,83 $'dan açıldı (52 haftalık aralık 46,38–94,89 $). Sıradaki bilanço Şubat 2027 sonunda (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "MarketBeat – State Street SFM payını azalttı (analist özeti)",
+     "url": "https://www.marketbeat.com/instant-alerts/filing-sprouts-farmers-market-inc-sfm-stock-state-street-corp-reduces-position-2026-11-29/"
+    }
+   ]
+  },
+  {
+   "ticker": "CF",
+   "sirket": "CF Industries",
+   "sira": 14,
+   "puan": "78%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "yok",
+   "ozet": "Bu hafta kayda değer bir şirket haberi yok; en son önemli olay 4 Kasım'daki 3. çeyrek bilançosuydu. Yönetim, azot fiyatlarının en az 2027'nin ilk yarısında yükselişte kalacağını öngörüyor; hisse yılbaşından beri yaklaşık %57 değer kazandı. Sıradaki bilanço Şubat 2027'de (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "Trefis – CF Industries yükselişinin arkasında ne var?",
+     "url": "https://www.trefis.com/stock/cf/articles/627632/what-did-cf-industries-stock-investors-miss-before-the-run/2026-11-23"
+    }
+   ]
+  },
+  {
+   "ticker": "MRP",
+   "sirket": "Millrose Properties",
+   "sira": 15,
+   "puan": "78%",
+   "endeks": "Aday",
+   "yeni": false,
+   "yon": "yok",
+   "ozet": "Bu hafta yeni bir şirket haberi yok; hukuk büroları yalnızca mevcut toplu davayı hatırlatmaya devam etti (başvuru son tarihi 8 Aralık 2026). Dava, şirketin Lennar'dan kiralamak üzere 200 milyon $'lık konut aldığı haberinin ardından hissenin 5 Ekim'de %8,5 düşmesine dayanıyor. Sıradaki bilanço Şubat 2027 sonunda (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "GlobeNewswire – Millrose'a karşı toplu dava duyurusu",
+     "url": "https://globenewswire.com/news-release/2026/11/25/3410628/10782/en/gainey-mckenna-egleston-announces-a-class-action-lawsuit-has-been-filed-against-millrose-properties-inc-mrp.html"
+    }
+   ]
+  },
+  {
+   "ticker": "TTD",
+   "sirket": "The Trade Desk",
+   "sira": 16,
+   "puan": "77%",
+   "endeks": "Aday",
+   "yeni": false,
+   "yon": "notr",
+   "ozet": "Hisse 23 Kasım'da %5,08 yükselişle 14,06 $'a çıktı; 27 Kasım'da gün içinde %2,98 artışla 14,51 $'a ulaşarak dört seanslık yükseliş serisini sürdürdü. Yükselişleri açıklayan bir şirket duyurusu ya da haber yok; hisse hâlâ 40,11 $'lık bir yıllık zirvesinin yaklaşık %64 altında. Sıradaki bilanço Şubat 2027 sonunda (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "JournalArta – TTD 23 Kasım'da %5,08 yükseldi",
+     "url": "https://journalarta.com/en/2026/11/24/the-trade-desk-ttd-stock-jumps-5-08-on-monday-up-10-1-in-a-month/"
+    },
+    {
+     "baslik": "JournalArta – TTD dördüncü günde de yükselişte",
+     "url": "https://journalarta.com/en/2026/11/27/the-trade-desk-shares-rise-nearly-3-for-fourth-straight-gain/"
+    }
+   ]
+  },
+  {
+   "ticker": "PYPL",
+   "sirket": "PayPal",
+   "sira": 17,
+   "puan": "77%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "notr",
+   "ozet": "Wedbush 25 Kasım'da PayPal'ı 'Nötr' notu ve 62 $ hedef fiyatla takibe aldı; bu hedef, MarketBeat'teki 46 analistin ortalama hedefi olan 55,09 $'ın üzerinde. Şirket 24 Kasım'da SEC'e 8-K bildirimi verdi, ancak içeriği bulduğumuz kaynaklarda yer almıyor. Sıradaki bilanço Şubat 2027 başında (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "ad-hoc-news – Wedbush PayPal'ı 'Nötr' notla takibe aldı",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/paypal-stock-wedbush-starts-coverage-with-neutral-rating/70563080"
+    }
+   ]
+  },
+  {
+   "ticker": "DLTR",
+   "sirket": "Dollar Tree",
+   "sira": 18,
+   "puan": "77%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "olumlu",
+   "ozet": "24 Kasım'da açıklanan 3. çeyrekte satışlar 5,08 milyar $ (beklenti 5,04 milyar $), düzeltilmiş hisse başı kâr 1,16 $ oldu (beklenti 0,91–0,92 $); benzer mağaza satışları %4,6 arttı. Yıllık düzeltilmiş hisse başı kâr rehberliği 8,05–8,25 $'a yükseltildi (orta nokta öncekinden %3,5 yukarıda); yıllık satış beklentisi 20,6–20,7 milyar $. Brüt marj 10 baz puan gerilese de hisse o gün %11,2 yükselişle 154,65 $'dan kapandı.",
+   "kaynaklar": [
+    {
+     "baslik": "Trefis – Dollar Tree marj gerilemesine rağmen neden yükseldi",
+     "url": "https://www.trefis.com/stock/dltr/articles/628749/why-dollar-tree-stock-jumped-despite-a-margin-slip/2026-11-25"
+    },
+    {
+     "baslik": "Investing.com – Dollar Tree 3. çeyrek beklentileri aştı",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-dollar-tree-tops-q3-2026-estimates-and-shares-jump-93CH-5048429"
+    }
+   ]
+  },
+  {
+   "ticker": "ANF",
+   "sirket": "Abercrombie & Fitch",
+   "sira": 19,
+   "puan": "77%",
+   "endeks": "Aday",
+   "yeni": false,
+   "yon": "olumlu",
+   "ozet": "24 Kasım'da açıklanan 3. çeyrekte satışlar yıllık %11 artışla rekor seviye olan 1,44 milyar $'a ulaştı (beklenti 1,37 milyar $); hisse başı kâr 3,82 $ oldu (beklenti 3,08 $, bunun yaklaşık 0,40 $'ı tek seferlik gümrük vergisi iadesinden). Benzer mağaza satışları %6 arttı. Yıllık satış büyümesi beklentisi %5'ten %6'ya, hisse başı kâr beklentisi 13,10–13,60 $'dan 13,70–13,90 $'a yükseltildi; hisse o gün %19,7 yükseldi.",
+   "kaynaklar": [
+    {
+     "baslik": "SEC – Abercrombie & Fitch 3. çeyrek sonuçları",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001018840/000101884026000052/q32026pressrelease.htm"
+    },
+    {
+     "baslik": "Trefis – Abercrombie hissesini ne yükseltti",
+     "url": "https://www.trefis.com/stock/anf/articles/628954/what-sent-abercrombie-fitch-stock-higher/2026-11-25"
+    }
+   ]
+  },
+  {
+   "ticker": "FAF",
+   "sirket": "First American Financial",
+   "sira": 20,
+   "puan": "77%",
+   "endeks": "Aday",
+   "yeni": false,
+   "yon": "yok",
+   "ozet": "Bu hafta kayda değer haber yok; en son önemli olay CEO Mark Seaton'ın 17 Kasım'da Stephens konferansında konut ipoteği piyasasının 2027'de de zayıf kalacağını söylemesiydi. Sıradaki bilanço Şubat 2027'de (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "Investing.com – First American, Stephens konferansında",
+     "url": "https://www.investing.com/news/transcripts/first-american-financial-at-stephens-conference-betting-on-tech-and-share-gains-93CH-5034315"
+    }
+   ]
+  },
+  {
+   "ticker": "GNTX",
+   "sirket": "Gentex",
+   "sira": 21,
+   "puan": "77%",
+   "endeks": "Aday",
+   "yeni": false,
+   "yon": "yok",
+   "ozet": "Bu hafta kayda değer bir şirket haberi yok. En son önemli olay 18 Kasım'da: Gentex, karartılabilir güneşlik teknolojisiyle 2026 Automotive News PACE Ödülü'nü (şirketin 9. PACE ödülü) kazandı; ürünün ilk müşteriye sevkiyatı 2027'de planlanıyor ve hisse o gün %2,9 yükseldi. Sıradaki bilanço Ocak 2027 sonunda (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "StockTitan – Gentex'e 2026 PACE Ödülü",
+     "url": "https://www.stocktitan.net/news/GNTX/gentex-wins-2026-pace-award-for-groundbreaking-dimmable-sun-visor-m21etpo7vad0.html"
+    }
+   ]
+  },
+  {
+   "ticker": "MLI",
+   "sirket": "Mueller Industries",
+   "sira": 22,
+   "puan": "76%",
+   "endeks": "Aday",
+   "yeni": false,
+   "yon": "notr",
+   "ozet": "27–28 Kasım'da yayımlanan haberlere göre yönetim kurulu üyesi Scott Jay Goldman 2.000 hisse sattı (toplam yaklaşık 103 bin $); hisse geçen hafta gördüğü 52 haftalık dip (52,09 $) civarında seyrediyor. Bunun dışında yeni bilanço, rehberlik ya da analist haberi bulunamadı. Sıradaki bilanço Şubat 2027 başında (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "The Lincolnian Online – Yönetici 103 bin $'lık hisse sattı",
+     "url": "https://www.thelincolnianonline.com/2026/11/28/mueller-industries-nysemli-director-sells-103020-00-in-stock.html"
+    },
+    {
+     "baslik": "BBNS – Scott Jay Goldman 2.000 hisse sattı",
+     "url": "https://baseballnewssource.com/2026/11/27/mueller-industries-nysemli-stock-insider-scott-jay-goldman-sells-2000-shares/11364061.html"
+    }
+   ]
+  },
+  {
+   "ticker": "EAT",
+   "sirket": "Brinker International",
+   "sira": 23,
+   "puan": "76%",
+   "endeks": "Aday",
+   "yeni": false,
+   "yon": "yok",
+   "ozet": "Bu hafta kayda değer bir şirket haberi yok. En son önemli olay 28 Ekim'deki 1. çeyrek (mali 2027) bilançosuydu; ardından 5 Kasım'da yıllık hissedar toplantısı yapıldı. Sıradaki bilanço Ocak 2027 sonunda (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "SEC – Brinker yıllık hissedar toplantısı 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000703351/000070335126000042/formannualshmeeting11052026.htm"
+    }
+   ]
+  },
+  {
+   "ticker": "SYF",
+   "sirket": "Synchrony Financial",
+   "sira": 24,
+   "puan": "76%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "olumsuz",
+   "ozet": "Rothschild Redburn 30 Kasım'da Synchrony'nin notunu 'Nötr'den 'Sat'a indirdi ve hedef fiyatı 78 $'dan 63 $'a düşürdü (yaklaşık %8 düşüş potansiyeli). Gerekçe: kredi portföyünün yaklaşık üçte ikisini oluşturan mağaza kartlarının 'şimdi al sonra öde' (BNPL) rakipleri ve alışverişi en uygun karta yönlendiren yapay zekâ ajanları karşısında yapısal gerileme riski; hisse yılbaşından beri yaklaşık %15 düşük. Sıradaki bilanço Ocak 2027 sonunda (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "Investing.com – Rothschild Redburn notu 'Sat'a indirdi",
+     "url": "https://www.investing.com/news/analyst-ratings/rothschild-redburn-cuts-synchrony-financial-stock-rating-to-sell-on-bnpl-ai-agent-threats-93CH-5055106"
+    }
+   ]
+  },
+  {
+   "ticker": "BBY",
+   "sirket": "Best Buy",
+   "sira": 25,
+   "puan": "75%",
+   "endeks": "S&P 500",
+   "yeni": false,
+   "yon": "olumlu",
+   "ozet": "Best Buy 24 Kasım'da açıkladığı 3. çeyrek (mali 2027) sonuçlarında gelirini %5,8 artışla 10,24 milyar $'a, benzer mağaza satışlarını %6,1 artırdı; düzeltilmiş hisse başı kâr %16 artışla 1,62 $ oldu. Yıllık rehberlik yükseltildi (gelir 43,0–43,3 milyar $, düzeltilmiş hisse başı kâr 6,90–7,05 $), ancak 4. çeyrek benzer satış beklentisi %2–4 ile 3. çeyreğin altında; hisse açılış öncesi %7'ye kadar yükseldi. Ardından Wedbush, Stifel, Goldman Sachs ve BNP Paribas Exane hedef fiyat yükseltirken DA Davidson notu 'Tut'a indirdi. Sıradaki bilanço Şubat 2027 sonu–Mart başında (tahmini).",
+   "kaynaklar": [
+    {
+     "baslik": "SEC – Best Buy 3. çeyrek sonuçları",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000764478/000076447826000045/bby-fy27q3xexx99.htm"
+    },
+    {
+     "baslik": "TipRanks – Benzer satışlar %6,1 arttı, hisse yükseldi",
+     "url": "https://www.tipranks.com/news/best-buys-bby-comparable-sales-jump-6-1-ahead-of-black-friday-whats-next-for-holiday-spending"
+    }
+   ]
+  },
+  {
+   "ticker": "HAS",
+   "sirket": "Hasbro",
+   "sira": 114,
+   "puan": "66%",
+   "endeks": "S&P 500",
+   "yeni": true,
+   "yon": "notr",
+   "ozet": "Bu hafta kayda değer şirket haberi yok; CFO Gina Goetter 24 Kasım'da önceden planlanmış (10b5-1) satışla 2.840 hisseyi ortalama 112,40 dolardan sattı (yaklaşık 319 bin dolar). Hisse 25 Kasım'da 112,24 dolardan açıldı; 52 haftalık zirve 124,62 dolar, analist ortalama hedefi 121 dolar. Son bilanço 20 Ekim'deydi (hisse başı kâr 2,90 dolar, beklenti 1,86 dolar); sıradaki bilanço tahmini Şubat 2027.",
+   "kaynaklar": [
+    {
+     "baslik": "MarketBeat – Hasbro CFO'su 319 bin dolarlık hisse sattı",
+     "url": "https://www.marketbeat.com/instant-alerts/insider-hasbro-nasdaq-has-cfo-sells-31921600-in-stock-2026-11-25/"
+    }
+   ]
+  },
+  {
+   "ticker": "CI",
+   "sirket": "Cigna Group",
+   "sira": 119,
+   "puan": "66%",
+   "endeks": "S&P 500",
+   "yeni": true,
+   "yon": "yok",
+   "ozet": "23-30 Kasım arasında kayda değer haber bulunamadı; en son önemli olay 5 Kasım'daki 3. çeyrek bilançosuydu (düzeltilmiş hisse başı kâr 7,98 dolar, beklenti 7,52 dolar; gelir 73,8 milyar dolar) ve şirket 2026 düzeltilmiş hisse başı kâr beklentisini en az 30,60 dolara yükseltti. RBC 19 Kasım'da hedef fiyatı 337'den 346 dolara çıkardı. Çeyreklik 1,56 dolar temettü için hak kesim tarihi 3 Aralık; sıradaki bilanço tahmini Şubat 2027 başı.",
+   "kaynaklar": [
+    {
+     "baslik": "ad-hoc-news – RBC, Cigna hedef fiyatını 346 dolara çıkardı",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/the-cigna-group-stock-rbc-raises-target-to-346-dollars/70536833"
+    },
+    {
+     "baslik": "MarketBeat – Dodge & Cox Cigna payını artırdı (bilanço ve temettü verileri)",
+     "url": "https://www.marketbeat.com/instant-alerts/filing-cigna-group-ci-shares-acquired-by-dodge-cox-2026-11-26/"
+    }
+   ]
+  },
+  {
+   "ticker": "WSM",
+   "sirket": "Williams-Sonoma",
+   "sira": 121,
+   "puan": "65%",
+   "endeks": "S&P 500",
+   "yeni": true,
+   "yon": "yok",
+   "ozet": "Bu hafta yeni haber bulunamadı; en son önemli olay 19 Kasım'daki 3. çeyrek bilançosuydu: gelir %5,8 artışla 1,99 milyar dolar, karşılaştırılabilir marka geliri %5,1 arttı, düzeltilmiş hisse başı kâr 2,19 dolar oldu ve beklentiyi aştı, buna rağmen hisse yaklaşık %12 düştü. Şirket yıllık rehberliğini korudu (karşılaştırılabilir büyüme %4,0-6,5, faaliyet marjı %17,8-18,2) ve 2027 rehberliğini Mart'ta vereceğini söyledi; sıradaki bilanço tahmini Mart 2027.",
+   "kaynaklar": [
+    {
+     "baslik": "Motley Fool – Williams-Sonoma 3. çeyrek konferans çağrısı metni",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/19/williams-sonoma-wsm-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "baslik": "Investing.com – WSM beklentiyi aştı, hisse %12 düştü",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-williamssonoma-q3-2026-beats-eps-stock-falls-12-93CH-5039588"
+    }
+   ]
+  },
+  {
+   "ticker": "MATX",
+   "sirket": "Matson",
+   "sira": 123,
+   "puan": "65%",
+   "endeks": "Aday",
+   "yeni": true,
+   "yon": "olumsuz",
+   "ozet": "Matson hissesi 24 Kasım'da şirkete özgü bir haber olmadan gün içinde yaklaşık %6 düşerek 191,78 dolara geriledi; bu, hissenin tipik günlük hareketinin (%1,2) yaklaşık altı katı. Aynı gün Kirby %1,8 düşerken ZIM %1,8 yükseldi, yani düşüş sektör geneline yayılmadı. Sıradaki bilanço tahmini Şubat 2027 sonu.",
+   "kaynaklar": [
+    {
+     "baslik": "Yahoo Finance (GuruFocus) – Matson hissesi haber olmadan %6 düştü",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/matson-matx-stock-down-6-153309583.html"
+    }
+   ]
+  },
+  {
+   "ticker": "INGR",
+   "sirket": "Ingredion",
+   "sira": 124,
+   "puan": "65%",
+   "endeks": "Aday",
+   "yeni": true,
+   "yon": "yok",
+   "ozet": "23-30 Kasım arasında kurumsal yatırımcı pozisyon bildirimleri dışında kayda değer haber bulunamadı; en son önemli olaylar 18 Kasım'da hissenin 1 yıllık dibe inmesi ve 20 Kasım'da UBS'in hedef fiyatı 98 dolara indirmesiydi. 5 Kasım'daki 3. çeyrek bilançosunda düzeltilmiş hisse başı kâr 2,75 dolardan 2,28 dolara düştü ve şirket 2026 düzeltilmiş hisse başı kâr beklentisini 9,25-9,70 dolara indirdi. Sıradaki bilanço tahmini Şubat 2027 başı.",
+   "kaynaklar": [
+    {
+     "baslik": "SEC – Ingredion 3. çeyrek 2026 sonuçları (8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001046257/000162828026070486/ingr-20260930xexx99.htm"
+    },
+    {
+     "baslik": "MarketBeat – UBS, Ingredion hedef fiyatını 98 dolara indirdi",
+     "url": "https://www.marketbeat.com/instant-alerts/analyst-ingredion-nyse-ingr-price-target-cut-to-9800-by-analysts-at-ubs-group-2026-11-20/"
+    }
+   ]
+  },
+  {
+   "ticker": "DAR",
+   "sirket": "Darling Ingredients",
+   "sira": 128,
+   "puan": "65%",
+   "endeks": "Aday",
+   "yeni": true,
+   "yon": "notr",
+   "ozet": "Darling hissesi 24 Kasım'da yaklaşık %6,7 düşerek 47 dolar civarına geriledi, 25 Kasım'da ise S&P 500 düşerken yaklaşık %5 yükselerek 49,49 dolara çıktı. Yükselişte, ABD Enerji Bakanlığı'nın 45Z temiz yakıt vergi kredisi modelini güncellemesi ve EPA'nın yaklaşık 1 milyar RIN'i yeniden dağıtmayı planladığı haberleri etkili oldu. Şirket 2026 için 2,2-2,3 milyar dolarlık birleşik düzeltilmiş FAVÖK beklentisini korudu; sıradaki bilanço tahmini Şubat 2027.",
+   "kaynaklar": [
+    {
+     "baslik": "Finexus – Biyoyakıt düzenlemesindeki netlikle Darling yükseldi",
+     "url": "https://api.finexus.net/api/news/earnings/129456/html"
+    },
+    {
+     "baslik": "MarketBeat – Darling hissesi %4,5 yükseldi",
+     "url": "https://www.marketbeat.com/instant-alerts/price-darling-ingredients-nyse-dar-stock-price-up-45-heres-what-happened-2026-11-25/"
+    }
+   ]
+  }
+ ]
+}
